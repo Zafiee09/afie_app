@@ -1,0 +1,5 @@
+{
+  "name": "PHP & MySQL CRUD App Guide",
+  "description": "An interactive guide and code viewer for building a modern CRUD (Create, Read, Update, Delete) web application using pure PHP and MySQL, designed for deployment on an Ubuntu server with Tailscale.",
+  "requestFramePermissions": []
+}
